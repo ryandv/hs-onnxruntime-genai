@@ -1,0 +1,9 @@
+packages: .
+
+-- Uncomment / adjust if onnxruntime-genai is not on the default
+-- linker search path (e.g. Ryzen AI SDK install location).
+--
+-- package hs-onnxruntime-genai
+--   extra-lib-dirs:     /opt/onnxruntime-genai/lib
+--   extra-include-dirs: /opt/onnxruntime-genai/include
+

@@ -1,0 +1,16 @@
+resolver: lts-23.0          # GHC 9.8.x – adjust to latest LTS as needed
+
+packages:
+  - .
+
+# Point these at wherever the Ryzen AI / OGA SDK installed the shared
+# library and header on your system.
+extra-lib-dirs:
+  - /usr/lib/python3.14/site-packages/onnxruntime_genai/
+
+extra-include-dirs:
+  - /usr/include
+
+ghc-options:
+  hs-onnxruntime-genai: >-
+    -optl-Wl,-rpath,/usr/lib/python3.14/site-packages/onnxruntime_genai/
